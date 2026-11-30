@@ -432,7 +432,7 @@ export default function Ec2Semana7() {
           <strong>Gobernanza:</strong> la Junta Directiva y el Comité de Deportes aprueban reglas, tarifas y cancelaciones.
         </p>
 
-        <h4 className="font-bold text-xl text-slate-900 pt-2">Indicadores para medir el avance</h4>
+        <h4 id="ec2-indicadores" className="font-bold text-xl text-slate-900 pt-2 scroll-mt-24">Indicadores para medir el avance</h4>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
           {indicadores.map((k) => (
             <div key={k.titulo} className="bg-white rounded-xl border border-slate-200 shadow-sm p-5 text-center">
