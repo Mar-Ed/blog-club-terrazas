@@ -95,7 +95,7 @@ export default function DiagnosticoVisual() {
         <div>
           <h3 className="text-2xl font-extrabold tracking-tight text-slate-900">Seis dimensiones de madurez digital</h3>
           <p className="mt-2 max-w-3xl text-base leading-relaxed text-slate-600">
-            La situación actual y la propuesta de mejora, organizadas por tema para leer el diagnóstico del club.
+            La situación actual y la propuesta de mejora, organizadas en los seis ejes del cuestionario IMD: E, P, T, C, A y S. Cada eje se evalúa mediante cuatro ítems del formulario.
           </p>
         </div>
         <div className="grid gap-5 md:grid-cols-2 2xl:grid-cols-3">
@@ -124,8 +124,12 @@ export default function DiagnosticoVisual() {
           ))}
         </div>
         <p className="text-sm leading-relaxed text-slate-600">
-          Dimensiones habituales de evaluación aplicadas al club. Las dimensiones exactas dependen del modelo DMM seleccionado; los beneficios y las metas son propuestas por validar.
+          Estos seis ejes organizan el cuestionario IMD del proyecto; complementan el análisis de procesos CMMI y de gestión de datos DMM. Sus puntuaciones no se convierten automáticamente en niveles de esos modelos. Las situaciones descritas aquí proceden del diagnóstico documental, no de respuestas calculadas del formulario.
         </p>
+        <a href="#cuestionario-imd" className={`inline-flex min-h-11 items-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-corporate-blue transition-colors hover:bg-corporate-light ${foco}`}>
+          <i className="fas fa-clipboard-list" aria-hidden="true" />
+          Consultar el instrumento, su escala y sus métricas
+        </a>
       </div>
 
       <nav aria-label="Continuar con el diagnóstico" className="grid gap-3 sm:grid-cols-3">

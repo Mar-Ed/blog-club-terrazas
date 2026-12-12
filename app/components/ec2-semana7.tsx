@@ -131,6 +131,9 @@ export default function Ec2Semana7() {
         <p className="text-blue-100 text-base md:text-lg max-w-3xl">
           Puntos 2 y 3 · Capacidad de procesos (CMMI V2.0) y madurez de datos (DMM) del Club Tennis Las Terrazas · Miraflores.
         </p>
+        <p className="mt-3 max-w-4xl text-sm leading-relaxed text-blue-100">
+          El <a href="#cuestionario-imd" className="font-semibold text-white underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">cuestionario IMD de 24 ítems</a> complementa este análisis con valoraciones sobre seis dimensiones digitales. Su índice 0–100 y sus bandas son métricas del proyecto, independientes de los niveles CMMI/DMM presentados en esta sección.
+        </p>
         <p className="text-xs text-blue-300 mt-5">
           UNTELS · Ingeniería de Sistemas — Marcelo Bilbao R. · Paul Irrarazabal A. · Valeri Flores R. | Docente: Arqque Pantigozo A.
         </p>

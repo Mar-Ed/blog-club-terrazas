@@ -7,6 +7,7 @@ import ValueChain from './components/value-chain';
 import TechInfrastructureDiagnosis from './components/tech-infrastructure';
 import Ec2Semana7 from './components/ec2-semana7';
 import DiagnosticoVisual from './components/diagnostico-visual';
+import CuestionarioImd from './components/cuestionario-imd';
 
 interface LightboxImage {
   src: string;
@@ -186,6 +187,16 @@ export default function Home() {
                 <li>
                   <button onClick={() => scrollToSection('diagnostico')} className="w-full text-left py-1.5 px-2 text-xs text-slate-600 hover:text-corporate-accent hover:bg-blue-50/50 rounded transition-colors">
                     Ficha y Contexto Institucional
+                  </button>
+                </li>
+                <li>
+                  <button onClick={() => scrollToSection('cuestionario-imd')} className="min-h-11 w-full rounded px-2 py-2 text-left text-xs font-semibold text-corporate-accent hover:bg-blue-50/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-corporate-accent">
+                    Cuestionario de Madurez Digital
+                  </button>
+                </li>
+                <li>
+                  <button onClick={() => scrollToSection('metricas-imd')} className="min-h-11 w-full rounded px-2 py-2 text-left text-xs text-slate-600 hover:bg-blue-50/50 hover:text-corporate-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-corporate-accent">
+                    Métricas y cálculo del IMD
                   </button>
                 </li>
                 <li>
@@ -1471,6 +1482,7 @@ export default function Home() {
           <BusinessModelCanvas />
           <ValueChain />
           <TechInfrastructureDiagnosis onSelectImage={setActiveModalImage} />
+          <CuestionarioImd />
           <DiagnosticoVisual />
           <Ec2Semana7 />
 
