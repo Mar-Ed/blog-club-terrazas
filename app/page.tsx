@@ -195,6 +195,11 @@ export default function Home() {
                   </button>
                 </li>
                 <li>
+                  <button onClick={() => scrollToSection('formulario-imd')} className="min-h-11 w-full rounded px-2 py-2 text-left text-xs font-semibold text-corporate-accent hover:bg-blue-50/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-corporate-accent">
+                    Responder, resultado y Excel
+                  </button>
+                </li>
+                <li>
                   <button onClick={() => scrollToSection('metricas-imd')} className="min-h-11 w-full rounded px-2 py-2 text-left text-xs text-slate-600 hover:bg-blue-50/50 hover:text-corporate-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-corporate-accent">
                     Métricas y cálculo del IMD
                   </button>

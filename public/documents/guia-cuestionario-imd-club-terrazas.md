@@ -106,3 +106,21 @@ Contrastar valoraciones con ficha N.º 8281, procedimientos, puesto de trabajo, 
 OECD/JRC. (2008). Handbook on Constructing Composite Indicators: Methodology and User Guide. https://www.oecd.org/en/publications/handbook-on-constructing-composite-indicators-methodology-and-user-guide_9789264043466-en.html
 
 La referencia orienta normalización y ponderación. No valida este formulario particular, sus anclajes, sus bandas ni su fiabilidad estadística.
+
+## Versión automática del blog · IMD-CT-1.0
+
+El cuestionario se completa en seis pasos, con cuatro afirmaciones por dimensión y las mismas 24 afirmaciones del formulario de referencia. Al enviar una evaluación completa se calcula automáticamente:
+
+- El promedio 1–5 y el índice 0–100 de cada dimensión.
+- El radar frente a una meta común de 75/100, equivalente a 4/5.
+- El IMD global 0–100 y su banda: Incipiente, Básico, En desarrollo, Integrado u Optimizado.
+- La brecha frente a 4/5 y el porcentaje de valoraciones favorables 4 o 5, por dimensión y globales.
+- El significado de la banda y orientaciones para priorizar las brechas.
+
+El historial se guarda en el almacenamiento local de este navegador y equipo. Si el almacenamiento falla, el resultado permanece en pantalla para descargarlo. No es una base compartida ni envía respuestas a Google Forms, Google Sheets o un servidor del blog. Borrar los datos del navegador elimina ese historial; los Excel descargados se conservan aparte.
+
+La descarga automática en Excel está activada al iniciar y puede desmarcarse. Hay botones para volver a descargar una evaluación o exportar el historial completo. Cada descarga genera una copia nueva; no modifica archivos Excel ya descargados.
+
+El archivo XLSX contiene Resumen, Respuestas, Dimensiones, Escala y Diccionario. Las celdas de cálculo usan fórmulas con resultados iniciales incluidos. Al editar los valores 1–5 de Respuestas en Excel, los promedios, índices, bandas, brechas y favorables se recalculan. Los porcentajes se guardan como proporciones y se muestran en formato porcentual.
+
+Cada fila corresponde a una evaluación individual; no se agrupan automáticamente perfiles o periodos distintos para atribuir una madurez institucional. Las bandas se asignan usando el valor sin redondear.
