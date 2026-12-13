@@ -1,8 +1,6 @@
 # Guía del cuestionario IMD · Club Tennis Las Terrazas Miraflores
 
-Formulario original: https://forms.gle/pLufJKbrY2ZUjH9fA
-
-La guía documenta un protocolo de análisis propuesto para el proyecto. Los indicadores siguientes resumen las afirmaciones; su redacción original se conserva en Google Forms. Este archivo no contiene respuestas ni resultados del club.
+La guía documenta un protocolo de análisis propuesto para el proyecto. Los indicadores siguientes resumen las 24 afirmaciones que se responden en el cuestionario automatizado del blog. Este archivo no contiene respuestas ni resultados del club.
 
 ## Elección y formato
 
@@ -12,7 +10,7 @@ Respondentes principales: Directiva, Deportes, Caja/Tesorería y TI con conocimi
 
 ## Escala de referencia propuesta
 
-Google Forms presenta solamente los números 1–5. Los anclajes de esta guía deben comunicarse y acordarse antes de la aplicación; no se atribuyen al formulario original ni reinterpretan respuestas históricas sin contexto.
+La versión automatizada presenta cada valor 1–5 con su significado. Los anclajes siguientes definen la interpretación de esta versión del cuestionario.
 
 1. Ausente: práctica inexistente o totalmente manual y personal.
 2. Parcial: iniciativas aisladas y aplicación irregular.
@@ -117,7 +115,7 @@ El cuestionario se completa en seis pasos, con cuatro afirmaciones por dimensió
 - La brecha frente a 4/5 y el porcentaje de valoraciones favorables 4 o 5, por dimensión y globales.
 - El significado de la banda y orientaciones para priorizar las brechas.
 
-El historial se guarda en el almacenamiento local de este navegador y equipo. Si el almacenamiento falla, el resultado permanece en pantalla para descargarlo. No es una base compartida ni envía respuestas a Google Forms, Google Sheets o un servidor del blog. Borrar los datos del navegador elimina ese historial; los Excel descargados se conservan aparte.
+El historial se guarda en el almacenamiento local de este navegador y equipo. Si el almacenamiento falla, el resultado permanece en pantalla para descargarlo. El historial es local y no se comparte entre equipos ni se envía a un servidor del blog. Borrar los datos del navegador elimina ese historial; los Excel descargados se conservan aparte.
 
 La descarga automática en Excel está activada al iniciar y puede desmarcarse. Hay botones para volver a descargar una evaluación o exportar el historial completo. Cada descarga genera una copia nueva; no modifica archivos Excel ya descargados.
 

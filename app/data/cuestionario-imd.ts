@@ -1,7 +1,5 @@
 export const imdQuestionnaire = {
   title: 'Cuestionario de Índice de Madurez Digital (IMD)',
-  url: 'https://forms.gle/pLufJKbrY2ZUjH9fA',
-  embeddedUrl: 'https://docs.google.com/forms/d/e/1FAIpQLScFAICzmbJP-M8rXmaqfJBqttmUvcgKWMVgFFeXajdkgKGAMg/viewform?embedded=true',
   dimensions: [
     {
       code: 'E', title: 'Estrategia y liderazgo', icon: 'fa-compass',

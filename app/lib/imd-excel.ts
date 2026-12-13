@@ -1,6 +1,5 @@
 import type { CellValue, Worksheet } from 'exceljs';
 import { imdBands, imdItems, imdScale, imdStatements, isImdSubmission, scoreImd, type ImdSubmission } from './imd-scoring';
-import { imdQuestionnaire } from '../data/cuestionario-imd';
 
 function columnName(number: number): string {
   let label = '';
@@ -67,9 +66,8 @@ export async function downloadImdExcel(records: ImdSubmission[], filename = 'Clu
     ['Lectura', 'Las bandas y anclajes son del proyecto. No certifican un nivel CMMI/DMM ni representan una evaluación institucional formal.'],
     ['Recalcular', 'Puede editar las respuestas 1–5 de la hoja Respuestas. Los promedios, bandas, brechas y favorables se recalculan con fórmulas.'],
     ['Base', 'Cada fila es una evaluación individual completa de 24 ítems. No se mezclan perfiles o periodos para estimar un resultado institucional.'],
-    ['Origen', 'Respuestas introducidas en el blog; no son envíos al formulario de Google ni una sincronización con Google Sheets.'],
+    ['Origen', 'Respuestas del cuestionario automatizado dentro del blog. El historial se conserva localmente en el navegador de origen.'],
     ['Conservación', 'Historial del navegador de origen y copia descargable. El archivo exportado no se actualiza después de nuevos envíos; se genera una nueva copia.'],
-    ['Formulario de referencia', { text: 'Cuestionario original IMD', hyperlink: imdQuestionnaire.url }],
   ];
   notes.forEach(row => scale.addRow(row));
   scale.columns = [{ width: 27 }, { width: 70 }, { width: 82 }, { width: 90 }];

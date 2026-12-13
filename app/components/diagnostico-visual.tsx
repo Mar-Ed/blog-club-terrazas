@@ -1,5 +1,3 @@
-import Image from 'next/image';
-
 const dimensiones = [
   {
     titulo: 'Estrategia y liderazgo',
@@ -45,51 +43,24 @@ const dimensiones = [
   },
 ];
 
-const imagen = '/images/infografia-club-terrazas.webp';
-const documento = '/documents/infografia-club-terrazas.pdf';
 const foco = 'focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-corporate-accent';
 
 export default function DiagnosticoVisual() {
   return (
     <section id="diagnostico-visual" aria-labelledby="diagnostico-visual-titulo" className="space-y-8 scroll-mt-24">
-      <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-        <div className="grid lg:grid-cols-[minmax(0,1fr)_17rem]">
-          <div className="bg-corporate-blue p-6 text-white sm:p-8">
-            <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-blue-100">Infografía del proyecto · CMMI y DMM</p>
-            <h2 id="diagnostico-visual-titulo" className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">
-              De la ficha de papel al autoservicio
-            </h2>
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-blue-100">
-              Una síntesis del diagnóstico de inscripción, matrícula y cobranza de las academias deportivas del Club Tennis Las Terrazas.
-            </p>
-            <ol aria-label="Ruta de madurez propuesta" className="mt-7 grid gap-3 sm:grid-cols-3">
-              {[
-                { nivel: 'Nivel 1', estado: 'Inicial · hoy', estilo: 'border-white/30 bg-white/10 text-white' },
-                { nivel: 'Nivel 2', estado: 'Gestionado', estilo: 'border-white/30 bg-white/10 text-white' },
-                { nivel: 'Nivel 3', estado: 'Definido · meta', estilo: 'border-amber-300 bg-amber-300 text-slate-900' },
-              ].map((paso) => (
-                <li key={paso.nivel} className={`rounded-xl border p-4 ${paso.estilo}`}>
-                  <p className="text-lg font-bold">{paso.nivel}</p>
-                  <p className="mt-1 text-sm">{paso.estado}</p>
-                </li>
-              ))}
-            </ol>
-            <a href="#dimensiones-digitales" className={`mt-6 inline-flex min-h-11 items-center rounded-lg border border-white/40 px-4 py-2 text-sm font-semibold transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white`}>
-              Explorar las seis dimensiones
-            </a>
-          </div>
-
-          <div className="flex flex-col items-center justify-center gap-4 bg-slate-100 p-6">
-            <a href={documento} target="_blank" rel="noopener noreferrer" aria-label="Abrir la infografía completa en PDF (se abre en otra pestaña)" className={`block w-40 overflow-hidden rounded-md border border-slate-300 bg-white shadow-md transition-shadow hover:shadow-lg ${foco}`}>
-              <Image src={imagen} alt="Vista previa de la infografía: diagnóstico, dimensiones de madurez, evidencia y ruta de mejora." width={1500} height={3888} sizes="160px" className="h-auto w-full" />
-            </a>
-            <a href={documento} download className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-white px-4 py-2 text-sm font-semibold text-corporate-blue shadow-sm ring-1 ring-slate-300 transition-colors hover:bg-blue-50 ${foco}`}>
-              <i className="fas fa-download" aria-hidden="true" />
-              Descargar PDF
-            </a>
-          </div>
-        </div>
-      </div>
+      <header className="rounded-2xl border border-blue-800 bg-corporate-blue p-6 text-white shadow-sm sm:p-8">
+        <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-blue-100">Diagnóstico y transformación digital · CMMI y DMM</p>
+        <h2 id="diagnostico-visual-titulo" className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">De la ficha de papel al autoservicio</h2>
+        <p className="mt-4 max-w-3xl text-base leading-relaxed text-blue-100">Diagnóstico de inscripción, matrícula y cobranza de las academias deportivas del Club Tennis Las Terrazas. Las dimensiones, evidencias, etapas de mejora e indicadores se desarrollan en las secciones del blog.</p>
+        <ol aria-label="Ruta de madurez propuesta" className="mt-7 grid gap-3 sm:grid-cols-3">
+          {[
+            { nivel: 'Nivel 1', estado: 'Inicial · hoy', estilo: 'border-white/30 bg-white/10 text-white' },
+            { nivel: 'Nivel 2', estado: 'Gestionado', estilo: 'border-white/30 bg-white/10 text-white' },
+            { nivel: 'Nivel 3', estado: 'Definido · meta', estilo: 'border-amber-300 bg-amber-300 text-slate-900' },
+          ].map(paso => <li key={paso.nivel} className={`rounded-xl border p-4 ${paso.estilo}`}><p className="text-lg font-bold">{paso.nivel}</p><p className="mt-1 text-sm">{paso.estado}</p></li>)}
+        </ol>
+        <a href="#dimensiones-digitales" className="mt-6 inline-flex min-h-11 items-center rounded-lg border border-white/40 px-4 py-2 text-sm font-semibold transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Explorar las seis dimensiones</a>
+      </header>
 
       <div id="dimensiones-digitales" className="space-y-5 scroll-mt-24">
         <div>
@@ -146,20 +117,6 @@ export default function DiagnosticoVisual() {
         ))}
       </nav>
 
-      <details id="infografia-original" className="group scroll-mt-24 overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
-        <summary className={`min-h-14 cursor-pointer px-5 py-4 text-base font-semibold text-corporate-blue transition-colors hover:bg-corporate-light sm:px-6 ${foco}`}>
-          Ver la infografía completa en el blog
-        </summary>
-        <figure className="border-t border-slate-200 bg-slate-100 p-3 sm:p-6">
-          <a href={documento} target="_blank" rel="noopener noreferrer" aria-label="Abrir la infografía en PDF para ampliar (se abre en otra pestaña)" className={`mx-auto block max-w-3xl rounded-sm ${foco}`}>
-            <Image src={imagen} alt="Infografía completa del diagnóstico del Club Terrazas. Las seis dimensiones se describen arriba; la evidencia, la ruta de mejora y los indicadores se desarrollan en las secciones enlazadas." width={1500} height={3888} sizes="(max-width: 768px) 100vw, 768px" className="h-auto w-full rounded-sm bg-white shadow-sm" />
-          </a>
-          <figcaption className="mx-auto mt-4 max-w-3xl text-sm leading-relaxed text-slate-600">
-            Club Tennis Las Terrazas · Miraflores. Proyecto CMMI y DMM, Ingeniería de Sistemas, UNTELS.
-            {' '}<a href={documento} target="_blank" rel="noopener noreferrer" className={`font-semibold text-corporate-blue underline underline-offset-4 ${foco}`}>Abrir PDF para ampliar (otra pestaña)</a>.
-          </figcaption>
-        </figure>
-      </details>
     </section>
   );
 }
